@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVision | Algorithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Algo<span>Vision</span></h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#sorting">Sorting</a>
+            <a href="#searching">Searching</a>
+            <a href="#analysis">Analysis</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Understand Algorithms <span>Visually</span></h1>
+        <p>Learn, explore and visualize algorithms step by step.</p>
+        <a href="#sorting" class="btn">Explore Algorithms</a>
+    </section>
+
+    <main class="container">
+
+       
+        <section id="sorting">
+            <h2>Sorting Algorithms</h2>
+
+            <div class="controls">
+                <select id="sortAlgorithm">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                    <option value="merge">Merge Sort</option>
+                    <option value="quick">Quick Sort</option>
+                </select>
+
+                <button id="generateBtn">Generate Array</button>
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+
+            <div class="settings">
+                <label>Speed:
+                    <input type="range" id="speed" min="1" max="100" value="50">
+                </label>
+
+                <label>Array Size:
+                    <input type="range" id="arraySize" min="5" max="60" value="25">
+                </label>
+            </div>
+
+            <div id="bars" class="visualizer"></div>
+            <p id="sortStatus">Ready to visualize an algorithm.</p>
+        </section>
+
+      
+        <section id="searching">
+            <h2>Searching Algorithms</h2>
+
+            <div class="controls">
+                <select id="searchAlgorithm">
+                    <option value="linear">Linear Search</option>
+                    <option value="binary">Binary Search</option>
+                </select>
+
+                <input type="number" id="searchValue" placeholder="Enter value">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div id="searchBars" class="visualizer"></div>
+            <p id="searchStatus">Choose an algorithm to begin.</p>
+        </section>
+
+        <!-- GRAPH SECTION -->
+        <section id="graph">
+            <h2>Graph Algorithms Visualizer</h2>
+
+            <div class="controls">
+                <select id="graphAlgorithm">
+                    <option value="bfs">BFS</option>
+                    <option value="dfs">DFS</option>
+                    <option value="dijkstra">Dijkstra</option>
+                </select>
+
+                <button id="graphStart">Start Graph</button>
+                <button id="graphReset">Reset Graph</button>
+            </div>
+
+            <div id="graphArea" class="graph-area"></div>
+            <p id="graphStatus">Select a graph algorithm.</p>
+        </section>
+
+        <!-- COMPLEXITY ANALYSIS -->
+        <section id="analysis">
+            <h2>Algorithm Complexity Analysis</h2>
+
+            <table>
+                <tr>
+                    <th>Algorithm</th>
+                    <th>Best Case</th>
+                    <th>Average Case</th>
+                    <th>Worst Case</th>
+                    <th>Space</th>
+                </tr>
+
+                <tr>
+                    <td>Bubble Sort</td>
+                    <td>O(n)</td>
+                    <td>O(n²)</td>
+                    <td>O(n²)</td>
+                    <td>O(1)</td>
+                </tr>
+
+                <tr>
+                    <td>Selection Sort</td>
+                    <td>O(n²)</td>
+                    <td>O(n²)</td>
+                    <td>O(n²)</td>
+                    <td>O(1)</td>
+                </tr>
+
+                <tr>
+                    <td>Insertion Sort</td>
+                    <td>O(n)</td>
+                    <td>O(n²)</td>
+                    <td>O(n²)</td>
+                    <td>O(1)</td>
+                </tr>
+
+                <tr>
+                    <td>Merge Sort</td>
+                    <td>O(n log n)</td>
+                    <td>O(n log n)</td>
+                    <td>O(n log n)</td>
+                    <td>O(n)</td>
+                </tr>
+
+                <tr>
+                    <td>Quick Sort</td>
+                    <td>O(n log n)</td>
+                    <td>O(n log n)</td>
+                    <td>O(n²)</td>
+                    <td>O(log n)</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AlgoVision | Analysis of Algorithms Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
